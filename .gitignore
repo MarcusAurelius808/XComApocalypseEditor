@@ -1,0 +1,19 @@
+# Build output
+bin/
+obj/
+dist/
+*.pdb
+*.user
+.vs/
+
+# Local game files / saves — never commit these.
+# Apocalypse saves are named SAVEGAME.00, SAVEGAME.01, ... (not *.sav),
+# tactical saves TACTGAME.*, strategy saves STRTGAME.*.
+UFO2P.EXE
+TACP.EXE
+SMKP.EXE
+SAVEGAME.*
+TACTGAME.*
+STRTGAME.*
+*.sav
+ApocEditorBackups/
